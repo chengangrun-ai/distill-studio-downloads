@@ -1,0 +1,11 @@
+{
+  "version": "1.0.13",
+  "notes": "原生窗口圆角与顶部拖动；登录列表补全；引擎 Cookie 回退；平台测试 15/19。",
+  "pub_date": "2026-12-17T15:43:48Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbWZWUWEzNUFYWU9pSlR3YTF2RlNvMjBpM3RCVkpvUlBFVkZoUFMweWZHbndrNU1yYWYrb0ZtcWFqWXBlbXlKeG1aRWk4RHA3SVBtSWlKOVJSRnhGRG81dDYrc1ZvMUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTA5NzYxCWZpbGU66JK46aaPXzEuMC4xM194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjEzCmJ4TjBtTDRMSTJVMndWcWVTajJEL3JyVVk1VGVzaFYzdjZpb2FHT2l2QXA0RG5oeHRqKytORHFMS2htTEZhV0s5Q1VYVW81dE5FanRobnNvUWl1WUR3PT0K",
+      "url": "https://github.com/chengangrun-ai/distill-studio-downloads/releases/download/v1.0.13/Distill-Setup-1.0.13-x64.exe"
+    }
+  }
+}

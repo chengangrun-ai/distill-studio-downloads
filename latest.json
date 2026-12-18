@@ -1,11 +1,11 @@
 {
-  "version": "1.0.15",
-  "notes": "更新安装完成后自动重新启动软件；1.0.14 起同时信任旧公钥和新公钥；启动失败或安装没完成时提示并给出手动启动入口。",
-  "pub_date": "2026-12-18T07:36:40Z",
+  "version": "1.0.16",
+  "notes": "功能菜单改成弧形列表：鼠标放上去弹出 5 个功能，滚轮转动切换，一格走一项；选了哪个功能就只出哪个功能的结果，可以单选也可以多选；本地视频和音频文件也能处理，结果输出在原文件旁边；「音频/视频转文字」：音频和视频都能转文字；画质按钮换成画质图标；画质滑块跟手拖动，松手吸附，点空白处收起",
+  "pub_date": "2026-12-18T16:45:43Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbWZWUWEzNUFYWU90c2liTytkMzJURlJrUTl4OTlCT1FWSmYxeCtjUjJuL1dpeGhMZ1poTmd0NFpBUnlmM010aXI0N1pxM2tDV2pnd0pnTXdNUG5EWmo2VXZ4STJmcHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTc5NDA5CWZpbGU66JK46aaPXzEuMC4xNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjE1CjdpeUNvRjh1bEJmb0VUeDdiTEhlbFBTNWFzakdWTjVXamp0b3Bpa0VjQmVGU3BBZG5kamMrZTZqcUdsUjdNa3llOElzQ0d4UHQrTFhHSWxuZytoeUNBPT0K",
-      "url": "https://github.com/chengangrun-ai/distill-studio-downloads/releases/download/v1.0.15/Distill-Setup-1.0.15-x64.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbWZWUWEzNUFYWUh2NDViS3lKY0FZQU92V2NzYlhrK0VaRTRQd3I5T1g1a0NOcFFucG8xbW1oMm9kK2dwcVpVenlQdkVGNjY4ZGxvNmxVTmxjRkVGMThqdXJBNGhuU3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjEyMjY5CWZpbGU66JK46aaPXzEuMC4xNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjE2CjZHZEM0RGZVbkxZUDFjLzJteHhYc3YrdFhWQ1lvQ1YxUytpUmZLcFhYVzEyNS8yWi9kWWVDMnZXUmdVTG9GR1hPYUNrSDd6bmdhR2c1Q05nRC90ZkFBPT0K",
+      "url": "https://github.com/chengangrun-ai/distill-studio-downloads/releases/download/v1.0.16/Distill-Setup-1.0.16-x64.exe"
     }
   }
 }
